@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Клубный Рейд 23.02</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="top-panel">
+        <h1>Клубный рейд: 23.02</h1>
+        <p>
+          Лови «фраги» по мишеням в компьютерном клубе. Играй 45 секунд, набирай максимум очков и делись
+          результатом с друзьями.
+        </p>
+      </header>
+
+      <section class="hud" aria-label="Панель статуса">
+        <div class="stat-card">
+          <span>Очки</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="stat-card">
+          <span>Комбо</span>
+          <strong id="combo">x1</strong>
+        </div>
+        <div class="stat-card">
+          <span>Время</span>
+          <strong id="time">45</strong>
+        </div>
+      </section>
+
+      <section class="arena-wrap">
+        <canvas id="arena" width="900" height="600" aria-label="Игровая арена"></canvas>
+        <div class="overlay" id="overlay">
+          <h2 id="overlay-title">Готов к турниру?</h2>
+          <p id="overlay-text">
+            Нажимай по целям: <em>Шлем</em>, <em>ПК-мышь</em>, <em>энергетик</em> и бонусная <em>лиана</em>.
+            С каждой серией попаданий растет множитель.
+          </p>
+          <div class="controls">
+            <button id="start-btn">Старт</button>
+            <button id="share-btn" class="ghost" type="button">Поделиться счётом</button>
+          </div>
+          <p class="best-score">Лучший результат на устройстве: <strong id="best-score">0</strong></p>
+        </div>
+      </section>
+
+      <footer class="legend">
+        <span>Шлем +10</span>
+        <span>Мышь +15</span>
+        <span>Энергетик +20</span>
+        <span>Лиана +35 +2с</span>
+      </footer>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
